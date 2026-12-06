@@ -1,0 +1,14 @@
+{
+  "id": "consolidation-20261206",
+  "branches": [
+    {
+      "name": "codex/review-this-module",
+      "sha": "93a44c5460ce9a82522b352027c1356268e7b55c"
+    }
+  ],
+  "release": null,
+  "validation": {
+    "method": "All branch heads are ancestors of master; source files are unchanged.",
+    "source_commit": "30a7ac48bb084e7bea33c0c0f714f0bbcc307c4a"
+  }
+}
